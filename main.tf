@@ -3,6 +3,6 @@ terraform {
 }
 
 resource "local_file" "demo" {
-  content  = "DevOps Winter Arc Day 59"
+  content                  = "DevOps Winter Arc Day 59"
   filename = "${path.module}/hello.txt"
 }
